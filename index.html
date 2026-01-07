@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthyLingo - AI Medical Report Simplification</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!-- Website Page -->
+    <div id="website-page" class="page active">
+        <!-- Header -->
+        <header>
+            <div class="header-content">
+                <div class="logo" onclick="showPage('website')">HealthyLingo</div>
+                <nav>
+                    <a onclick="scrollToSection('problem')">Problem</a>
+                    <a onclick="scrollToSection('solution')">Solution</a>
+                    <a onclick="scrollToSection('features')">Features</a>
+                    <a onclick="scrollToSection('roadmap')">Roadmap</a>
+                    <a onclick="scrollToSection('impact')">Impact</a>
+                </nav>
+                <button class="cta-button" onclick="showPage('demo')">Get Started</button>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>AI-Powered Medical Report Simplification</h1>
+                <p>Making healthcare clear, inclusive, and accessible for everyone. Understand your medical reports in
+                    simple language, in 22+ Indian regional languages.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="showPage('demo')">Start Free Demo</button>
+                    <button class="btn-secondary" onclick="scrollToSection('solution')">Learn More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Problem Statement Section -->
+        <section id="problem">
+            <div class="container">
+                <h2>🔍 The Challenge We're Solving</h2>
+                <div class="problem-grid">
+                    <div class="problem-card">
+                        <h3>Medical Jargon Barrier</h3>
+                        <p>Complex medical terminology makes it impossible for most patients to understand their own
+                            reports, leading to confusion and anxiety.</p>
+                    </div>
+                    <div class="problem-card">
+                        <h3>Language Accessibility Gap</h3>
+                        <p>Most reports are in English only, creating language barriers for regional language speakers
+                            across India.</p>
+                    </div>
+                    <div class="problem-card">
+                        <h3>Misinformation Spread</h3>
+                        <p>Patients turn to unreliable online sources ("Dr. Google"), leading to unnecessary panic and
+                            poor health decisions.</p>
+                    </div>
+                    <div class="problem-card">
+                        <h3>Doctor Time Constraints</h3>
+                        <p>Doctors are overworked and cannot always spend time explaining complex reports in detail to
+                            every patient.</p>
+                    </div>
+                    <div class="problem-card">
+                        <h3>Poor Healthcare Outcomes</h3>
+                        <p>Miscommunication between doctors and patients results in low health literacy and suboptimal
+                            treatment adherence.</p>
+                    </div>
+                    <div class="problem-card">
+                        <h3>Rural-Urban Divide</h3>
+                        <p>Healthcare accessibility remains a major challenge in rural and underserved regions of India.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution Section -->
+        <section class="solution-section" id="solution">
+            <div class="container">
+                <h2>💡 Our Solution: HealthyLingo</h2>
+                <p
+                    style="text-align: center; color: var(--color-slate-500); max-width: 700px; margin: 0 auto var(--space-32);">
+                    HealthyLingo acts as a bridge between doctors and patients, removing language barriers and medical
+                    jargon to empower informed healthcare decisions.</p>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">📄</div>
+                        <h3>AI-Powered Simplification</h3>
+                        <p>Convert complex medical reports into clear, easy-to-understand explanations without losing
+                            medical accuracy.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌐</div>
+                        <h3>Multilingual Translation</h3>
+                        <p>Support for 22+ Indian regional languages including Tamil, Telugu, Kannada, Malayalam, Hindi,
+                            and more.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🖼️</div>
+                        <h3>OCR-Based Upload</h3>
+                        <p>Upload medical reports as PDF or photographs. Our OCR technology extracts text accurately
+                            from scanned documents.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🚨</div>
+                        <h3>Emergency Detection</h3>
+                        <p>Intelligent system detects critical findings and suggests nearby doctors or hospitals for
+                            immediate care.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">👥</div>
+                        <h3>Doctor Referrals</h3>
+                        <p>Connect users to verified medical professionals in their area for consultation and follow-up
+                            care.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>User-Friendly Interface</h3>
+                        <p>Designed for all age groups with intuitive navigation, accessibility features, and clear
+                            visual hierarchy.</p>
+                    </div>
+                </div>
+
+                <div class="system-flow">
+                    <h3 style="text-align: center; margin-bottom: var(--space-32);">How HealthyLingo Works</h3>
+                    <div class="flow-steps">
+                        <div class="flow-step">
+                            <div class="step-number">1</div>
+                            <div class="step-label">Login & Setup Profile</div>
+                        </div>
+                        <div class="flow-step">
+                            <div class="step-number">2</div>
+                            <div class="step-label">Upload Report</div>
+                        </div>
+                        <div class="flow-step">
+                            <div class="step-number">3</div>
+                            <div class="step-label">OCR Extraction</div>
+                        </div>
+                        <div class="flow-step">
+                            <div class="step-number">4</div>
+                            <div class="step-label">AI Simplification</div>
+                        </div>
+                        <div class="flow-step">
+                            <div class="step-number">5</div>
+                            <div class="step-label">Choose Language</div>
+                        </div>
+                        <div class="flow-step">
+                            <div class="step-number">6</div>
+                            <div class="step-label">View & Share</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features">
+            <div class="container">
+                <h2>⚙️ Technical Architecture</h2>
+                <div class="tech-stack">
+                    <div class="tech-item">
+                        <strong>OCR & Parsing</strong>
+                        <p>Tesseract OCR for accurate text extraction from scanned reports and images</p>
+                    </div>
+                    <div class="tech-item">
+                        <strong>AI Engine</strong>
+                        <p>NLP-based models for intelligent medical jargon simplification</p>
+                    </div>
+                    <div class="tech-item">
+                        <strong>Translation Layer</strong>
+                        <p>IndicTrans & AI4Bharat APIs for accurate regional language translation</p>
+                    </div>
+                    <div class="tech-item">
+                        <strong>Frontend</strong>
+                        <p>React with Tailwind CSS for responsive, accessible UI</p>
+                    </div>
+                    <div class="tech-item">
+                        <strong>Backend</strong>
+                        <p>FastAPI with MongoDB for secure, scalable data handling</p>
+                    </div>
+                    <div class="tech-item">
+                        <strong>Location Services</strong>
+                        <p>OpenStreetMap & Nominatim API for doctor discovery</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Roadmap Section -->
+        <section class="roadmap-section" id="roadmap">
+            <div class="container">
+                <h2>🗺️ Development Roadmap</h2>
+                <div class="roadmap-phases">
+                    <div class="phase-card">
+                        <div class="phase-title">Phase 1: MVP</div>
+                        <ul>
+                            <li>Report upload (PDF/Image)</li>
+                            <li>AI simplification engine</li>
+                            <li>Regional language translation</li>
+                            <li>Doctor referral support</li>
+                        </ul>
+                    </div>
+                    <div class="phase-card">
+                        <div class="phase-title">Phase 2: Enhanced</div>
+                        <ul>
+                            <li>Voice narration in local languages</li>
+                            <li>Voice-based report search</li>
+                            <li>Hospital system integration</li>
+                            <li>Advanced analytics dashboard</li>
+                        </ul>
+                    </div>
+                    <div class="phase-card">
+                        <div class="phase-title">Phase 3: National Vision</div>
+                        <ul>
+                            <li>Government healthcare platform integration</li>
+                            <li>Nationwide hospital partnerships</li>
+                            <li>Improved accessibility across India</li>
+                            <li>Scalable production infrastructure</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Section -->
+        <section id="impact">
+            <div class="container">
+                <h2>🎯 Impact & Benefits</h2>
+                <div class="impact-grid">
+                    <div class="impact-card">
+                        <div class="impact-icon">👤</div>
+                        <h3>Patient Empowerment</h3>
+                        <p>Reduces anxiety by improving understanding of health reports and enables informed healthcare
+                            decisions</p>
+                    </div>
+                    <div class="impact-card">
+                        <div class="impact-icon">👨‍⚕️</div>
+                        <h3>Doctor Efficiency</h3>
+                        <p>Saves consultation time and improves doctor-patient communication quality</p>
+                    </div>
+                    <div class="impact-card">
+                        <div class="impact-icon">🌏</div>
+                        <h3>Healthcare Accessibility</h3>
+                        <p>Bridges urban-rural healthcare gaps and supports non-English speakers</p>
+                    </div>
+                    <div class="impact-card">
+                        <div class="impact-icon">🇮🇳</div>
+                        <h3>National Vision</h3>
+                        <p>Aligns with Digital India, Ayushman Bharat, and e-Sanjeevani initiatives</p>
+                    </div>
+                </div>
+
+                <h3 style="margin-top: var(--space-48); margin-bottom: var(--space-24);">Competitive Landscape</h3>
+                <table class="competitive-table">
+                    <thead>
+                        <tr>
+                            <th>Competitor</th>
+                            <th>Current Offering</th>
+                            <th>HealthyLingo Advantage</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Google Health AI</strong></td>
+                            <td>General health information</td>
+                            <td>Direct report simplification + Indian language focus</td>
+                        </tr>
+                        <tr>
+                            <td><strong>MedlinePlus</strong></td>
+                            <td>Static medical resources</td>
+                            <td>Personalized report analysis with AI</td>
+                        </tr>
+                        <tr>
+                            <td><strong>AI4Bharat</strong></td>
+                            <td>Language translation</td>
+                            <td>Medical-context-aware explanations</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Risk Management Section -->
+        <section>
+            <div class="container">
+                <h2>⚠️ Risk Management Strategy</h2>
+                <div class="risk-grid">
+                    <div class="risk-card">
+                        <div class="risk-label">Medical Accuracy Risk</div>
+                        <p><strong style="color: var(--color-slate-900);">Misinterpretation of medical terms</strong>
+                        </p>
+                        <div class="mitigation-label">Mitigation</div>
+                        <p>Validated medical dictionaries and expert review before deployment</p>
+                    </div>
+                    <div class="risk-card">
+                        <div class="risk-label">Privacy & Security Risk</div>
+                        <p><strong style="color: var(--color-slate-900);">Sensitive patient data exposure</strong></p>
+                        <div class="mitigation-label">Mitigation</div>
+                        <p>Secure processing, end-to-end encryption, and compliance with healthcare standards</p>
+                    </div>
+                    <div class="risk-card">
+                        <div class="risk-label">Scaling Quality Risk</div>
+                        <p><strong style="color: var(--color-slate-900);">Translation consistency across
+                                languages</strong></p>
+                        <div class="mitigation-label">Mitigation</div>
+                        <p>Gradual rollout with continuous quality monitoring and human validation</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conclusion Section -->
+        <section class="conclusion-section">
+            <div class="container">
+                <h2>Making Healthcare Clear & Inclusive</h2>
+                <p>HealthyLingo combines cutting-edge AI, multilingual support, and healthcare expertise to empower
+                    patients, support doctors, and strengthen India's entire healthcare ecosystem. Together, we're
+                    building a future where everyone understands their health.</p>
+                <button class="conclusion-btn" onclick="showPage('demo')">Start Your Journey Today</button>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <p><strong>HealthyLingo</strong> – AI-Powered Medical Report Simplification Platform</p>
+                <p>Making healthcare accessible, clear, and inclusive for everyone in India</p>
+                <p style="margin-top: var(--space-32); color: rgba(255, 255, 255, 0.6); font-size: 12px;">© 2026
+                    HealthyLingo. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Demo Page -->
+    <div id="demo-page" class="page">
+        <header>
+            <div class="header-content">
+                <button class="back-button" onclick="showPage('website')">← Back to Website</button>
+                <div style="flex: 1;"></div>
+            </div>
+        </header>
+
+        <div class="demo-header">
+            <h1>📋 Medical Report Analyzer</h1>
+            <p>Upload your medical report and get a clear, simple explanation in your preferred language</p>
+        </div>
+
+        <div class="demo-content">
+            <div class="demo-card">
+                <h2>Upload Your Medical Report</h2>
+
+                <div class="upload-area" onclick="document.getElementById('fileInput').click()">
+                    <div class="upload-icon">📤</div>
+                    <p><strong>Click to upload</strong> or drag and drop</p>
+                    <p style="font-size: 12px; color: var(--color-gray-400);">JPG, PNG, or PDF • Max 20 MB</p>
+                </div>
+                <input type="file" id="fileInput" class="file-input" onchange="handleFileUpload()">
+
+                <div>
+                    <label style="font-weight: 600; display: block; margin-bottom: var(--space-8);">Select
+                        Language</label>
+                    <select class="language-select" id="languageSelect">
+                        <option value="english">English</option>
+                        <option value="hindi">हिंदी (Hindi)</option>
+                        <option value="tamil">தமிழ் (Tamil)</option>
+                        <option value="telugu">తెలుగు (Telugu)</option>
+                        <option value="kannada">ಕನ್ನಡ (Kannada)</option>
+                        <option value="malayalam">മലയാളം (Malayalam)</option>
+                        <option value="marathi">मराठी (Marathi)</option>
+                        <option value="gujarati">ગુજરાતી (Gujarati)</option>
+                        <option value="bengali">বাংলা (Bengali)</option>
+                        <option value="punjabi">ਪੰਜਾਬੀ (Punjabi)</option>
+                    </select>
+                </div>
+
+                <div id="processingStatus"
+                    style="display: none; text-align: center; padding: var(--space-32); background: rgba(33, 128, 141, 0.05); border-radius: var(--radius-lg); margin-bottom: var(--space-24);">
+                    <p style="font-weight: 600; color: var(--color-teal-500); margin-bottom: var(--space-16);">🔄
+                        Processing your report...</p>
+                    <div
+                        style="display: flex; gap: var(--space-8); justify-content: center; flex-wrap: wrap; font-size: 13px; color: var(--color-slate-500);">
+                        <span>✓ Extracting text from image</span>
+                        <span>✓ Identifying medical parameters</span>
+                        <span>✓ Converting to simple language</span>
+                    </div>
+                </div>
+
+                <div id="reportResult" style="display: none;">
+                    <div class="report-result">
+                        <h3>📊 Your Report Simplified</h3>
+                        <p id="resultText"
+                            style="color: var(--color-slate-900); line-height: 1.8; margin-bottom: var(--space-16);">
+                        </p>
+
+                        <h4
+                            style="color: var(--color-slate-900); margin-top: var(--space-24); margin-bottom: var(--space-12);">
+                            Blood Test Results Summary</h4>
+                        <table class="report-table">
+                            <thead>
+                                <tr>
+                                    <th>Measurement</th>
+                                    <th>Your Value</th>
+                                    <th>Normal Range</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Hemoglobin (Hb)</strong></td>
+                                    <td>14.5 g/dL</td>
+                                    <td>12-17.5</td>
+                                    <td><span class="status-normal">✓ Normal</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>White Blood Cells</strong></td>
+                                    <td>7,200</td>
+                                    <td>4,500-11,000</td>
+                                    <td><span class="status-normal">✓ Normal</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Glucose (Fasting)</strong></td>
+                                    <td>105 mg/dL</td>
+                                    <td>70-100</td>
+                                    <td><span class="status-warning">⚠ Slightly High</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Cholesterol</strong></td>
+                                    <td>195 mg/dL</td>
+                                    <td>Below 200</td>
+                                    <td><span class="status-normal">✓ Normal</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <div style="margin-top: var(--space-24);">
+                            <h4 style="color: var(--color-slate-900); margin-bottom: var(--space-12);">📝 What This
+                                Means</h4>
+                            <div
+                                style="background: white; padding: var(--space-16); border-radius: var(--radius-base); border-left: 3px solid var(--color-teal-500);">
+                                <p style="color: var(--color-slate-900); font-size: 13px; line-height: 1.8; margin: 0;">
+                                    <strong>Hemoglobin:</strong> This measures the oxygen-carrying protein in your red
+                                    blood cells. Your level is healthy and means your blood is carrying oxygen well
+                                    throughout your body.
+                                </p>
+                            </div>
+
+                            <div
+                                style="background: white; padding: var(--space-16); border-radius: var(--radius-base); border-left: 3px solid var(--color-teal-500); margin-top: var(--space-12);">
+                                <p style="color: var(--color-slate-900); font-size: 13px; line-height: 1.8; margin: 0;">
+                                    <strong>White Blood Cells:</strong> These help your body fight infections. Your
+                                    count is normal, showing your immune system is functioning well.
+                                </p>
+                            </div>
+
+                            <div
+                                style="background: white; padding: var(--space-16); border-radius: var(--radius-base); border-left: 3px solid var(--color-orange-500); margin-top: var(--space-12);">
+                                <p style="color: var(--color-slate-900); font-size: 13px; line-height: 1.8; margin: 0;">
+                                    <strong>Glucose (Fasting):</strong> Blood sugar is a bit higher than ideal fasting
+                                    levels. This may mean your body is using sugar differently. <strong>Discuss with
+                                        your doctor</strong> about lifestyle changes like diet and exercise.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="disclaimer">
+                            <strong>⚠️ Important Disclaimer:</strong> This explanation is for your understanding only.
+                            It is not a diagnosis or medical advice. Always consult your doctor for medical decisions.
+                            HealthyLingo does not replace professional medical care.
+                        </div>
+
+                        <button class="btn-primary" onclick="resetDemo()"
+                            style="width: 100%; margin-top: var(--space-24);">Upload Another Report</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="container">
+                <p><strong>HealthyLingo</strong> – AI-Powered Medical Report Simplification Platform</p>
+                <p>Making healthcare accessible, clear, and inclusive for everyone in India</p>
+                <p style="margin-top: var(--space-32); color: rgba(255, 255, 255, 0.6); font-size: 12px;">© 2026
+                    HealthyLingo. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
